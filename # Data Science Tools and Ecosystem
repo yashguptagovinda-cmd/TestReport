@@ -1,0 +1,42 @@
+## Introduction
+This notebook provides an overview of commonly used data science tools, programming languages, libraries, and basic arithmetic operations used in data science.
+## Data Science Languages
+Some of the popular languages used by data scientists are:
+- Python
+- R
+- SQL
+- Julia
+- Scala
+## Data Science Libraries
+Commonly used libraries in data science include:
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- TensorFlow
+## Data Science Tools
+
+| Tool | Purpose |
+|------|--------|
+| Jupyter Notebook | Interactive coding |
+| RStudio | R development |
+| GitHub | Version control |
+| Apache Spark | Big data processing |
+## Arithmetic Expression Examples
+Below are some examples of arithmetic operations:
+- Addition
+- Subtraction
+- Multiplication
+- Division
+(3 * 4) + 5
+minutes = 180
+hours = minutes / 60
+hours
+## Objectives
+- List popular data science languages
+- Identify commonly used libraries
+- Demonstrate simple arithmetic operations
+- Share notebooks using GitHub
+## Author
+Yash Gupta
